@@ -1,0 +1,61 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    Makefile                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/11/11 15:44:00 by tfranca           #+#    #+#              #
+#    Updated: 2026/12/03 17:07:15 by tfranca          ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
+NAME = push_swap
+
+LIBFT_DIR = ./libft
+LIBFT = $(LIBFT_DIR)/libft.a
+
+CC = cc
+CFLAGS = -Wall -Wextra -Werror -I$(LIBFT_DIR) -Iinclude
+DBGFLAGS = -g -O0
+
+SRCS = main.c \
+		error_handling.c \
+		parsing_utils.c \
+		parsing.c \
+		stack_utils.c \
+		swap.c \
+		push.c \
+		rotate.c \
+		reverse_rotate.c \
+		small_stack.c \
+		bench_utils.c  \
+		
+
+OBJS = $(SRCS:.c=.o)
+
+all: $(NAME)
+
+$(NAME): $(LIBFT) $(OBJS)
+	$(CC) $(CFLAGS) $(OBJS) $(LIBFT) -o $(NAME)
+
+$(LIBFT):
+	make -C $(LIBFT_DIR)
+
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+clean:
+	make -C $(LIBFT_DIR) clean
+	rm -f $(OBJS)
+
+fclean: clean
+	make -C $(LIBFT_DIR) fclean
+	rm -f $(NAME)
+
+re: fclean all
+
+debug: fclean
+	$(MAKE) CFLAGS="$(CFLAGS) $(DBGFLAGS)" all
+
+.PHONY: all clean fclean re debug
