@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:33:45 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/04 16:46:16 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/07 14:53:32 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,12 +35,12 @@ void	dispatch_sort(t_stack *a, t_stack *b, t_config *cfg, t_bench *bench)
 		sort_small(a, b, bench);
 	else if (cfg->mode == SIMPLE)
 		sort_simple(a, b, bench); // need to code this
-	else if (cfg->mode == MEDIUM)
+/* 	else if (cfg->mode == MEDIUM)
 		sort_medium(a, b, bench); // need to code this
 	else if (cfg->mode == COMPLEX)
 		sort_complex (a, b, bench); // need to code this
 	else
-		sort_adaptive(a, b, bench); // need to code this
+		sort_adaptive(a, b, bench); // need to code this */
 }
 
 int main(int ac, char **av)
@@ -48,9 +48,11 @@ int main(int ac, char **av)
 	t_stack 	*a;
 	t_stack 	*b;
 	t_config	cfg;
+	t_bench		bench;
 
 	a = NULL;
 	b = NULL;
+	ft_bzero(&bench, sizeof(t_bench));
 	if (ac < 2)
 		return (0);
 	a = parse_args(ac, av, &cfg);
@@ -64,6 +66,9 @@ int main(int ac, char **av)
 	}
 	index_stack(a);
 	print_stack(a, 'a');
-
+	dispatch_sort(a, b, &cfg, &bench);
+	print_stack(a, 'a');
+	if (cfg.bench)
+		print_bench(&bench, 2);
 	return (0);
 }

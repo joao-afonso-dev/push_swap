@@ -6,7 +6,7 @@
 #    By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/11 15:44:00 by tfranca           #+#    #+#              #
-#    Updated: 2026/12/03 17:07:15 by tfranca          ###   ########.fr        #
+#    Updated: 2026/12/07 11:23:31 by tfranca          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -30,6 +30,7 @@ SRCS = main.c \
 		reverse_rotate.c \
 		small_stack.c \
 		bench_utils.c  \
+		simple_sort.c \
 		
 
 OBJS = $(SRCS:.c=.o)

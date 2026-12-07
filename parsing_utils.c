@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:15:53 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/04 12:07:07 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/07 14:40:21 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,7 +73,7 @@ int	parse_int_check(char *s, int *output)
 
 int	parse_flag(char *flag, t_config *cfg)
 {
-	if (!flag || !cfg)
+	if (!flag)
 		return (0);
 	if (ft_strncmp(flag, "--simple", 9) == 0)
 		cfg->mode = SIMPLE;
