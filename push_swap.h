@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:26 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/10 11:17:05 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/10 15:33:49 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -103,7 +103,11 @@ void	rrr(t_stack *a, t_stack *b, t_bench *bench);
 
 // sort
 int	find_min_pos(t_stack *stack);
-void	get_min_top(t_stack *stack, t_bench *bench);
+int	find_max_pos(t_stack *stack);
+void	get_min_top_a(t_stack *a, t_bench *bench);
+void	get_max_top_a(t_stack *a, t_bench *bench);
+void	get_max_top_b(t_stack *b, t_bench *bench);
+void	push_cheapest(t_stack *a, t_stack *b, t_bench *bench);
 void	sort_small(t_stack *a, t_stack *b, t_bench *bench);
 void	sort_3(t_stack *stack, t_bench *bench);
 int	find_index_pos(t_stack *stack, int lookup_index);

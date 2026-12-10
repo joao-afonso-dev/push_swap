@@ -6,58 +6,12 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 11:49:41 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/04 16:45:49 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/10 15:34:32 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	find_min_pos(t_stack *stack)
-{
-	t_node	*current;
-	int 	min_val;
-	int		min_pos;
-	int		curr_pos;
-
-	if (!stack || !stack->top)
-		return (0);
-	current = stack->top;
-	min_val = current->val;
-	min_pos = 0;
-	curr_pos = 0;
-	while (current)
-	{
-		if (min_val > current->val)
-		{
-			min_val = current->val;
-			min_pos = curr_pos;
-		}
-		current = current->next;
-		curr_pos++;
-	}
-	return (min_pos);
-}
-
-void	get_min_top(t_stack *stack, t_bench *bench)
-{
-	int pos;
-	int steps;
-
-	if (!stack || stack->size <= 1)
-		return ;
-	pos = find_min_pos(stack);
-	if (pos <= stack->size / 2)
-	{
-		while (pos--)
-			ra(stack, bench);
-	}
-	else
-	{
-		steps = stack->size - pos;
-		while (steps--)
-			rra(stack, bench);
-	}
-}
 void	sort_small(t_stack *a, t_stack *b, t_bench *bench)
 {
 	if (!a || !b || a->size <= 1 || is_sorted(a))
@@ -69,7 +23,7 @@ void	sort_small(t_stack *a, t_stack *b, t_bench *bench)
 	}
 	while (a->size > 3)
 	{
-		get_min_top(a, bench);
+		get_min_top_a(a, bench);
 		pb(a, b, bench);
 	}
 	sort_3(a, bench);
