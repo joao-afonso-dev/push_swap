@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:29:56 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/10 11:02:57 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/10 11:14:08 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,8 @@ void	bring_index_top_b(t_stack *b, int target, t_bench *bench)
 	int steps;
 
 	pos = find_index_pos(b, target);
+	if (pos < 0)
+		return ;
 	steps = b->size - pos;
 	if (pos <= b->size / 2)
 	{
@@ -55,8 +57,8 @@ void	push_to_b(t_stack *a, t_stack *b, t_bench *bench)
 	{
 		if (a->top->index <= i)
 		{
-			pb (a, b, bench);
-			rb (b, bench);
+			pb(a, b, bench);
+			rb(b, bench);
 			i++;
 		}
 		else if (a->top->index <= i + range)

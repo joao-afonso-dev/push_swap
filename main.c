@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:33:45 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/09 16:25:07 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/10 11:14:42 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,9 +35,9 @@ void	dispatch_sort(t_stack *a, t_stack *b, t_config *cfg, t_bench *bench)
 		sort_small(a, b, bench); // mudar isto para nao dar merda meter o small dentro de cada um dos algoritmos
 	else if (cfg->mode == SIMPLE)
 		sort_simple(a, b, bench);
-/* 	else if (cfg->mode == MEDIUM) // chunk sort
-		sort_medium(a, b, bench); // need to code this
-	else if (cfg->mode == COMPLEX)
+ 	else if (cfg->mode == MEDIUM) // chunk sort
+		sort_medium(a, b, bench); // need to test this
+/*	else if (cfg->mode == COMPLEX)
 		sort_complex (a, b, bench); // need to code this
 	else
 		sort_adaptive(a, b, bench); // need to code this */
