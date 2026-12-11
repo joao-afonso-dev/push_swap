@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 11:10:10 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/10 15:33:26 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/11 12:10:45 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -88,6 +88,8 @@ void	push_cheapest(t_stack *a, t_stack *b, t_bench *bench)
 
 void	sort_simple(t_stack *a, t_stack *b, t_bench *bench)
 {
+	if (a->size <= 5)
+		sort_small(a, b, bench); 
 	if (!a || !a->top || a->size <= 1 || !b || is_sorted(a))
 		return ;
 	if (a->size == 2)
