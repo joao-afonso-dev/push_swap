@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:26 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/10 15:33:49 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/11 15:47:23 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -118,7 +118,8 @@ int	define_range(int size);
 void	bring_index_top_b(t_stack *b, int target, t_bench *bench);
 void	push_to_b(t_stack *a, t_stack *b, t_bench *bench);
 
-
+int		find_target_b(t_stack *b, int val);
+void	exec_rotations(t_stack *a, t_stack *b, t_bench *bench, int *c);
 // bench
 void	count_moves(t_bench *bench, int *move_count);
 void	put_bench(char *type, int count, int fd);

@@ -6,13 +6,13 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:33:45 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/11 12:10:41 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/11 17:34:39 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	print_stack(t_stack *stack, char name)
+void	print_stack(t_stack *stack, char name) // tirar
 {
 	t_node	*curr;
 
