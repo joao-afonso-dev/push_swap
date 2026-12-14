@@ -6,7 +6,7 @@
 #    By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/11 15:44:00 by tfranca           #+#    #+#              #
-#    Updated: 2026/12/10 15:33:50 by tfranca          ###   ########.fr        #
+#    Updated: 2026/12/14 14:06:49 by tfranca          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -33,6 +33,7 @@ SRCS = main.c \
 		simple_sort.c \
 		medium_sort.c \
 		simple_sort_utils.c  \
+		stack_utils_two.c \
 
 OBJS = $(SRCS:.c=.o)
 
