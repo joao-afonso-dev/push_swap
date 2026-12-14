@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:33:45 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 15:59:19 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 19:41:49 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,8 +36,8 @@ void	dispatch_sort(t_stack *a, t_stack *b, t_config *cfg, t_bench *bench)
 		sort_simple(a, b, bench);
  	else if (cfg->mode == MEDIUM) // chunk sort
 		sort_medium(a, b, bench); // need to test this
-/*	else if (cfg->mode == COMPLEX)
-		sort_complex (a, b, bench); // need to code this
+	else if (cfg->mode == COMPLEX)
+		sort_complex (a, b, bench); // need to test this
 	else
 		sort_adaptive(a, b, bench); // need to code this */
 }

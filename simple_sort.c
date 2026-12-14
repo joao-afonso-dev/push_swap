@@ -3,15 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   simple_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 11:10:10 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 14:05:09 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 20:45:33 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
 
 int	find_target_b(t_stack *b, int index)
 {

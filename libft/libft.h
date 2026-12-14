@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 15:30:51 by tfranca           #+#    #+#             */
-/*   Updated: 2026/11/26 10:52:29 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 20:35:34 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,12 +89,12 @@ t_list			*ft_lstmap(t_list *lst, void *(*f)(void *),
 
 // ft_printf //
 
-int	ft_print_address(void *m_address);
-int	ft_print_char(int c);
-int	ft_print_format(char spec, va_list ap);
-int	ft_print_number(long nbr);
-int	ft_print_string(char *s);
-int	ft_print_unsigned(size_t n, char *base_str);
-int	ft_printf(const char *str, ...);
+int				ft_print_address(void *m_address);
+int				ft_print_char(int c);
+int				ft_print_format(char spec, va_list ap);
+int				ft_print_number(long nbr);
+int				ft_print_string(char *s);
+int				ft_print_unsigned(size_t n, char *base_str);
+int				ft_printf(const char *str, ...);
 
 #endif

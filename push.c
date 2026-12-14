@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   push.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 10:51:09 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/04 16:34:23 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 20:55:52 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void push(t_stack *dest, t_stack *src)
+void	push(t_stack *dest, t_stack *src)
 {
 	t_node	*node;
 

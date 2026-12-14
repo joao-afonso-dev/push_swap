@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   stack_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 14:25:38 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/04 11:43:02 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 21:09:07 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,11 +63,11 @@ int	dup_check(t_stack *stack, int val)
 
 void	index_stack(t_stack *stack)
 {
-	t_node *current;
-	t_node *comp;
+	t_node	*current;
+	t_node	*comp;
 	int		rank;
 
-	if(!stack || !stack->top)
+	if (!stack || !stack->top)
 		return ;
 	current = stack->top;
 	while (current)

@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+         #
+#    By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/11 15:44:00 by tfranca           #+#    #+#              #
-#    Updated: 2026/12/14 14:06:49 by tfranca          ###   ########.fr        #
+#    Updated: 2026/12/14 20:44:50 by joaooli2         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -28,10 +28,13 @@ SRCS = main.c \
 		push.c \
 		rotate.c \
 		reverse_rotate.c \
+		disorder_metric.c \
 		small_stack.c \
 		bench_utils.c  \
 		simple_sort.c \
 		medium_sort.c \
+		complex_sort.c 
+		adaptative_sort.c \
 		simple_sort_utils.c  \
 		stack_utils_two.c \
 

@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   stack_utils_two.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 14:04:07 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 14:05:01 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 20:50:20 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
- int	find_index_pos(t_stack *stack, int target)
+int	find_index_pos(t_stack *stack, int target)
 {
 	t_node	*current;
 	int		pos;

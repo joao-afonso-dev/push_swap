@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parsing.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:52:31 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/04 12:03:50 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 20:34:15 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,8 +36,6 @@ t_node	*parse_one(char *n)
 	node->prev = NULL;
 	return (node);
 }
-
-
 
 static void	parse_split_list(t_stack *stack, char **split)
 {

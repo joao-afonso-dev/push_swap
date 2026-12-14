@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parsing_utils.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:15:53 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/07 14:40:21 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 20:57:33 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,8 +34,8 @@ int	is_valid_input(char *s)
 
 long	atol_ovrfl_check(char *s)
 {
-	long res;
-	int	sign;
+	long	res;
+	int		sign;
 
 	res = 0;
 	sign = 1;
@@ -48,7 +48,7 @@ long	atol_ovrfl_check(char *s)
 	while (*s)
 	{
 		if (res > (LONG_MAX - (*s - '0')) / 10)
-				return ((long)INT_MAX + 1);
+			return ((long)INT_MAX + 1);
 		if (*s >= '0' && *s <= '9')
 			res = res * 10 + (*s - '0');
 		s++;
