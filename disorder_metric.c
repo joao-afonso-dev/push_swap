@@ -6,7 +6,7 @@
 /*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 19:49:51 by joaooli2          #+#    #+#             */
-/*   Updated: 2026/12/14 20:46:07 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/14 21:24:42 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,12 @@
 
 double	compute_disorder(t_stack *a)
 {
-	unsigned int	size;
 	long int		mistakes;
 	long int		total;
 	t_node			*current;
 	t_node			*runner;
 
-	size = ft_lstsize(a);
-	if (!a || size <= 1)
+	if (!a || a->size <= 1)
 		return (0.0);
 	total = (long)a->size * (long)(a->size - 1) / 2;
 	mistakes = 0;
