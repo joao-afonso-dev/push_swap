@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:29:56 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/11 17:35:41 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 16:44:05 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,10 @@ void	sort_medium(t_stack *a, t_stack *b, t_bench *bench)
 	if (!a || !a->top || !b || a->size <=1 || is_sorted(a))
 		return ;
 	if (a->size <= 5)
-		sort_small(a, b, bench); 
+	{
+		sort_small(a, b, bench);
+		return ;
+	}
 	push_to_b(a, b, bench);
 	while (b->size > 0)
 	{

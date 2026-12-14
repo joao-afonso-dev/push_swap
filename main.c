@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:33:45 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/11 17:34:39 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 15:59:19 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ int main(int ac, char **av)
 	index_stack(a);
 	dispatch_sort(a, b, &cfg, &bench);
 	if (cfg.bench)
-		print_bench(&bench, 2);
+		print_bench(&bench, &cfg, 2);
 	free_stack(a);
 	free_stack(b);
 	return (0);

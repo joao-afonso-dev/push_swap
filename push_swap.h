@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:26 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 14:08:28 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/14 15:57:55 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -128,7 +128,7 @@ void	exec_rotations(t_stack *a, t_stack *b, t_bench *bench, int *c);
 // bench
 void	count_moves(t_bench *bench, int *move_count);
 void	put_bench(char *type, int count, int fd);
-void	print_bench(t_bench *bench, int fd);
+void    print_bench(t_bench *bench, t_config *cfg, int fd);
 
 
 #endif
