@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
+/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:29:56 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 16:44:05 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/15 12:47:01 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	define_range(int size)
 {
-	int range;
+	int	range;
 
 	if (size <= 100)
 		range = 15;
@@ -26,7 +26,7 @@ int	define_range(int size)
 void	bring_index_top_b(t_stack *b, int target, t_bench *bench)
 {
 	int	pos;
-	int steps;
+	int	steps;
 
 	pos = find_index_pos(b, target);
 	if (pos < 0)
@@ -46,9 +46,9 @@ void	bring_index_top_b(t_stack *b, int target, t_bench *bench)
 
 void	push_to_b(t_stack *a, t_stack *b, t_bench *bench)
 {
-	int range;
-	int i;
-	
+	int	range;
+	int	i;
+
 	if (!a || !b || a->size <= 1 || !bench || is_sorted(a))
 		return ;
 	range = define_range(a->size);
@@ -73,7 +73,7 @@ void	push_to_b(t_stack *a, t_stack *b, t_bench *bench)
 
 void	sort_medium(t_stack *a, t_stack *b, t_bench *bench)
 {
-	if (!a || !a->top || !b || a->size <=1 || is_sorted(a))
+	if (!a || !a->top || !b || a->size <= 1 || is_sorted(a))
 		return ;
 	if (a->size <= 5)
 	{

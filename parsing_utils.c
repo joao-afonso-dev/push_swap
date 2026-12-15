@@ -6,7 +6,7 @@
 /*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:15:53 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 20:57:33 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 12:48:30 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,7 +60,7 @@ long	atol_ovrfl_check(char *s)
 
 int	parse_int_check(char *s, int *output)
 {
-	long val;
+	long	val;
 
 	if (!is_valid_input(s))
 		return (0);
@@ -85,12 +85,12 @@ int	parse_flag(char *flag, t_config *cfg)
 		cfg->mode = ADAPTIVE;
 	else if (ft_strncmp(flag, "--bench", 8) == 0)
 		cfg->bench = 1;
-	else 
+	else
 		return (0);
 	return (1);
 }
 
-int	consume_flag(int ac, char **av, t_stack *stack, t_config* cfg)
+int	consume_flag(int ac, char **av, t_stack *stack, t_config *cfg)
 {
 	int	i;
 

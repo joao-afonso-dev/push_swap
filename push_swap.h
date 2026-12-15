@@ -6,14 +6,14 @@
 /*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:26 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 21:12:55 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 12:52:39 by joaooli2         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-#include "libft/libft.h"
+# include "libft/libft.h"
 
 typedef struct s_node
 {
@@ -127,6 +127,6 @@ void	exec_rotations(t_stack *a, t_stack *b, t_bench *bench, int *c);
 // bench
 void	count_moves(t_bench *bench, int *move_count);
 void	put_bench(char *type, int count, int fd);
-void    print_bench(t_bench *bench, t_config *cfg, int fd);
+void	print_bench(t_bench *bench, t_config *cfg, int fd);
 
 #endif
