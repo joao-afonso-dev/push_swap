@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 11:49:41 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/10 15:34:32 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/15 12:46:06 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,15 +27,15 @@ void	sort_small(t_stack *a, t_stack *b, t_bench *bench)
 		pb(a, b, bench);
 	}
 	sort_3(a, bench);
-	while(b->size)
+	while (b->size)
 		pa(a, b, bench);
 }
 
 void	sort_3(t_stack *stack, t_bench *bench)
 {
-	int one;
-	int two;
-	int three;
+	int	one;
+	int	two;
+	int	three;
 
 	if (is_sorted(stack) || !stack || stack->size != 3)
 		return ;
