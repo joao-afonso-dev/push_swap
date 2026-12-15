@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:33:45 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 19:41:49 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 12:41:11 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,14 +27,20 @@ void	print_stack(t_stack *stack, char name) // tirar
 	}
 }
 
+void	free_stack_exit(t_stack *a)
+{
+	if (a)
+		free_stack(a);
+	exit(1);
+}
+
 void	dispatch_sort(t_stack *a, t_stack *b, t_config *cfg, t_bench *bench)
 {
 	if (is_sorted(a))
-		return;
-// mudar isto para nao dar merda meter o small dentro de cada um dos algoritmos
-	if (cfg->mode == SIMPLE)
+		return ;
+	if (cfg->mode == SIMPLE) // greedy insertion sort
 		sort_simple(a, b, bench);
- 	else if (cfg->mode == MEDIUM) // chunk sort
+	else if (cfg->mode == MEDIUM) // chunk sort
 		sort_medium(a, b, bench); // need to test this
 	else if (cfg->mode == COMPLEX)
 		sort_complex (a, b, bench); // need to test this
@@ -42,10 +48,10 @@ void	dispatch_sort(t_stack *a, t_stack *b, t_config *cfg, t_bench *bench)
 		sort_adaptive(a, b, bench); // need to code this */
 }
 
-int main(int ac, char **av)
+int	main(int ac, char **av)
 {
-	t_stack 	*a;
-	t_stack 	*b;
+	t_stack		*a;
+	t_stack		*b;
 	t_config	cfg;
 	t_bench		bench;
 
@@ -56,13 +62,10 @@ int main(int ac, char **av)
 		return (0);
 	a = parse_args(ac, av, &cfg);
 	if (!a)
-		return(0);
+		return (0);
 	b = init_stack();
 	if (!b)
-	{
-		free_stack(a);
-		return (1);
-	}
+		free_stack_exit(a);
 	index_stack(a);
 	dispatch_sort(a, b, &cfg, &bench);
 	if (cfg.bench)
