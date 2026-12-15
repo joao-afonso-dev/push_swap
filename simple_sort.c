@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 11:10:10 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 20:45:33 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 12:44:06 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ void	prep_push(t_stack *a, t_stack *b, t_bench *bench, int *c)
 int	pair_cost(int cost_a, int cost_b)
 {
 	int	ca;
-	int cb;
+	int	cb;
 
 	ca = cost_a;
 	cb = cost_b;
@@ -73,10 +73,10 @@ int	pair_cost(int cost_a, int cost_b)
 
 void	push_cheapest(t_stack *a, t_stack *b, t_bench *bench)
 {
-	t_node *curr;
-	int c[2];
-	int best[3];
-	int	pos;
+	t_node	*curr;
+	int		c[2];
+	int		best[3];
+	int		pos;
 
 	curr = a->top;
 	best[2] = a->size + b->size;
