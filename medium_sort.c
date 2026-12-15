@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:29:56 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/15 12:47:01 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 16:01:28 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,8 +73,11 @@ void	push_to_b(t_stack *a, t_stack *b, t_bench *bench)
 
 void	sort_medium(t_stack *a, t_stack *b, t_bench *bench)
 {
+	double	disorder;
+
 	if (!a || !a->top || !b || a->size <= 1 || is_sorted(a))
 		return ;
+	disorder = compute_disorder(a, bench);
 	if (a->size <= 5)
 	{
 		sort_small(a, b, bench);

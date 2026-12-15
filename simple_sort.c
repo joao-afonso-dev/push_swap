@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 11:10:10 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/15 12:44:06 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/15 14:12:54 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -101,8 +101,11 @@ void	push_cheapest(t_stack *a, t_stack *b, t_bench *bench)
 
 void	sort_simple(t_stack *a, t_stack *b, t_bench *bench)
 {
+	double	disorder;
+
 	if (!a || !a->top || !b || a->size <= 1 || is_sorted(a))
 		return ;
+	disorder = compute_disorder(a, bench);
 	if (a->size <= 5)
 	{
 		sort_small(a, b, bench);

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   complex_sort.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 16:28:32 by joaooli2          #+#    #+#             */
-/*   Updated: 2026/12/14 16:47:06 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 16:02:31 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,11 +50,13 @@ static void	radix_pass(t_stack *a, t_stack *b, t_bench *bench, int bit)
 
 void	sort_complex(t_stack *a, t_stack *b, t_bench *bench)
 {
-	int	bits;
-	int	i;
+	int		bits;
+	int		i;
+	double	disorder;
 
 	if (!a || !a->top || !b || a->size <= 1 || is_sorted(a))
 		return ;
+	disorder = compute_disorder(a, bench);
 	if (a->size <= 5)
 	{
 		sort_small(a, b, bench);

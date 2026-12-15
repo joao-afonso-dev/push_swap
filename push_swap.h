@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 10:33:26 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/15 12:52:39 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 14:05:54 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,18 +46,19 @@ typedef struct s_config
 
 typedef struct s_bench
 {
-	int	sa;
-	int	sb;
-	int	ss;
-	int	pa;
-	int	pb;
-	int	ra;
-	int	rb;
-	int	rr;
-	int	rra;
-	int	rrb;
-	int	rrr;
-	int	total;
+	int		sa;
+	int		sb;
+	int		ss;
+	int		pa;
+	int		pb;
+	int		ra;
+	int		rb;
+	int		rr;
+	int		rra;
+	int		rrb;
+	int		rrr;
+	int		total;
+	double	disorder;
 }	t_bench;
 
 //error handling
@@ -111,7 +112,7 @@ void	sort_small(t_stack *a, t_stack *b, t_bench *bench);
 void	sort_3(t_stack *stack, t_bench *bench);
 int		find_index_pos(t_stack *stack, int lookup_index);
 void	move_index_top(t_stack *a, int target, t_bench *bench);
-double	compute_disorder(t_stack *a);
+double	compute_disorder(t_stack *a, t_bench *bench);
 void	sort_simple(t_stack *a, t_stack *b, t_bench *bench);
 void	sort_medium(t_stack *a, t_stack *b, t_bench *bench);
 void	sort_complex(t_stack *a, t_stack *b, t_bench *bench);

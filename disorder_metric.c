@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   disorder_metric.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: joaooli2 <joaooli2@student.42porto.com>    +#+  +:+       +#+        */
+/*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 19:49:51 by joaooli2          #+#    #+#             */
-/*   Updated: 2026/12/14 21:24:42 by joaooli2         ###   ########.fr       */
+/*   Updated: 2026/12/15 13:55:16 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-double	compute_disorder(t_stack *a)
+double	compute_disorder(t_stack *a, t_bench *bench)
 {
 	long int		mistakes;
 	long int		total;
@@ -35,5 +35,6 @@ double	compute_disorder(t_stack *a)
 		}
 		current = current->next;
 	}
+	bench->disorder = (double)mistakes / (double)total;
 	return ((double)mistakes / (double)total);
 }

@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:32:37 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/14 16:02:02 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/15 15:58:44 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,20 @@ void	count_moves(t_bench *bench, int *move_count)
 	bench->total++;
 }
 
+void	put_disorder(double disorder, int fd)
+{
+	int	scaled;
+
+	scaled = (int)(disorder * 10000 + 0.5);
+	ft_putstr_fd("[bench] disorder: ", fd);
+	ft_putnbr_fd(scaled / 100, fd);
+	ft_putchar_fd('.', fd);
+	if (scaled % 100 < 10)
+		ft_putchar_fd('0', fd);
+	ft_putnbr_fd(scaled % 100, fd);
+	ft_putstr_fd("%\n", fd);
+}
+
 void	put_bench(char *type, int count, int fd)
 {
 	ft_putstr_fd(type, fd);
@@ -28,17 +42,25 @@ void	put_bench(char *type, int count, int fd)
 	ft_putchar_fd('\n', fd);
 }
 
-void	put_config(char *bench, int strat, int fd)
+void	put_config(char *str, int strat, int fd, t_bench *bench)
 {
-	ft_putstr_fd(bench, fd);
+	ft_putstr_fd(str, fd);
 	if (strat == 0)
-		ft_putstr_fd("Adaptive", fd);
+	{
+		ft_putstr_fd("Adaptive / ", fd);
+		if (bench->disorder < 0.2)
+			ft_putstr_fd("O(n^2)", fd);
+		else if (bench->disorder < 0.5)
+			ft_putstr_fd("O(√n)", fd);
+		else
+			ft_putstr_fd("O(nlog(n))", fd);
+	}
 	else if (strat == 1)
 		ft_putstr_fd("Simple O(n^2)", fd);
 	else if (strat == 2)
 		ft_putstr_fd("Medium O(√n)", fd);
 	else if (strat == 3)
-		ft_putstr_fd("Complex O(log(n))", fd);
+		ft_putstr_fd("Complex O(nlog(n))", fd);
 	ft_putchar_fd('\n', fd);
 }
 
@@ -47,7 +69,10 @@ void	print_bench(t_bench *bench, t_config *cfg, int fd)
 	if (!bench)
 		return ;
 	if (cfg->bench)
-		put_config("[bench] stategy: ", cfg->mode, fd);
+	{
+		put_disorder(bench->disorder, 2);
+		put_config("[bench] stategy: ", cfg->mode, fd, bench);
+	}
 	put_bench("[bench] total ops: ", bench->total, fd);
 	put_bench("[bench] pa: ", bench->pa, fd);
 	put_bench("[bench] pb: ", bench->pb, fd);
