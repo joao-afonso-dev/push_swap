@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 14:39:30 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/11 15:00:50 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/15 12:48:28 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 int	find_min_pos(t_stack *stack)
 {
 	t_node	*current;
-	int 	min_val;
+	int		min_val;
 	int		min_pos;
 	int		curr_pos;
 
@@ -40,10 +40,10 @@ int	find_min_pos(t_stack *stack)
 
 int	find_max_pos(t_stack *stack)
 {
-	t_node *current;
-	int max_val;
-	int	max_pos;
-	int	curr_pos;
+	t_node	*current;
+	int		max_val;
+	int		max_pos;
+	int		curr_pos;
 
 	if (!stack || !stack->top)
 		return (-1);
@@ -66,8 +66,8 @@ int	find_max_pos(t_stack *stack)
 
 void	get_min_top_a(t_stack *a, t_bench *bench)
 {
-	int pos;
-	int steps;
+	int	pos;
+	int	steps;
 
 	if (!a || a->size <= 1)
 		return ;
@@ -87,8 +87,8 @@ void	get_min_top_a(t_stack *a, t_bench *bench)
 
 void	get_max_top_b(t_stack *b, t_bench *bench)
 {
-	int pos;
-	int steps;
+	int	pos;
+	int	steps;
 
 	if (!b || b->size <= 1)
 		return ;
@@ -108,8 +108,8 @@ void	get_max_top_b(t_stack *b, t_bench *bench)
 
 void	get_max_top_a(t_stack *a, t_bench *bench)
 {
-	int pos;
-	int steps;
+	int	pos;
+	int	steps;
 
 	if (!a || a->size <= 1)
 		return ;
