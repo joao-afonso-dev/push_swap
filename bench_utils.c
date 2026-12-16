@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:32:37 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/15 15:58:44 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/16 17:40:36 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,14 +51,14 @@ void	put_config(char *str, int strat, int fd, t_bench *bench)
 		if (bench->disorder < 0.2)
 			ft_putstr_fd("O(n^2)", fd);
 		else if (bench->disorder < 0.5)
-			ft_putstr_fd("O(√n)", fd);
+			ft_putstr_fd("O(n√n)", fd);
 		else
 			ft_putstr_fd("O(nlog(n))", fd);
 	}
 	else if (strat == 1)
 		ft_putstr_fd("Simple O(n^2)", fd);
 	else if (strat == 2)
-		ft_putstr_fd("Medium O(√n)", fd);
+		ft_putstr_fd("Medium O(n√n)", fd);
 	else if (strat == 3)
 		ft_putstr_fd("Complex O(nlog(n))", fd);
 	ft_putchar_fd('\n', fd);
