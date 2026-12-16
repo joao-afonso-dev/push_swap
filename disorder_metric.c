@@ -6,13 +6,13 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 19:49:51 by joaooli2          #+#    #+#             */
-/*   Updated: 2026/12/15 13:55:16 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/16 14:51:52 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-double	compute_disorder(t_stack *a, t_bench *bench)
+void	compute_disorder(t_stack *a, t_bench *bench)
 {
 	long int		mistakes;
 	long int		total;
@@ -36,5 +36,4 @@ double	compute_disorder(t_stack *a, t_bench *bench)
 		current = current->next;
 	}
 	bench->disorder = (double)mistakes / (double)total;
-	return ((double)mistakes / (double)total);
 }
