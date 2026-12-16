@@ -101,11 +101,9 @@ void	push_cheapest(t_stack *a, t_stack *b, t_bench *bench)
 
 void	sort_simple(t_stack *a, t_stack *b, t_bench *bench)
 {
-	double	disorder;
-
 	if (!a || !a->top || !b || a->size <= 1 || is_sorted(a))
 		return ;
-	disorder = compute_disorder(a, bench);
+	compute_disorder(a, bench);
 	if (a->size <= 5)
 	{
 		sort_small(a, b, bench);
