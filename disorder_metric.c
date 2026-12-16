@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 19:49:51 by joaooli2          #+#    #+#             */
-/*   Updated: 2026/12/16 14:51:52 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/16 15:04:33 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ void	compute_disorder(t_stack *a, t_bench *bench)
 	t_node			*runner;
 
 	if (!a || a->size <= 1)
-		return (0.0);
+		return ;
 	total = (long)a->size * (long)(a->size - 1) / 2;
 	mistakes = 0;
 	current = a->top;
