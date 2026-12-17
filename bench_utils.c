@@ -6,7 +6,7 @@
 /*   By: tfranca <tfranca@student.42porto.com>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:32:37 by tfranca           #+#    #+#             */
-/*   Updated: 2026/12/16 17:40:36 by tfranca          ###   ########.fr       */
+/*   Updated: 2026/12/17 12:21:01 by tfranca          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,23 +66,23 @@ void	put_config(char *str, int strat, int fd, t_bench *bench)
 
 void	print_bench(t_bench *bench, t_config *cfg, int fd)
 {
-	if (!bench)
+	if (!bench || !cfg)
 		return ;
 	if (cfg->bench)
 	{
-		put_disorder(bench->disorder, 2);
-		put_config("[bench] stategy: ", cfg->mode, fd, bench);
+		put_disorder(bench->disorder, fd);
+		put_config("[bench] strategy: ", cfg->mode, fd, bench);
+		put_bench("[bench] total ops: ", bench->total, fd);
+		put_bench("[bench] pa: ", bench->pa, fd);
+		put_bench("[bench] pb: ", bench->pb, fd);
+		put_bench("[bench] sa: ", bench->sa, fd);
+		put_bench("[bench] sb: ", bench->sb, fd);
+		put_bench("[bench] ss: ", bench->ss, fd);
+		put_bench("[bench] ra: ", bench->ra, fd);
+		put_bench("[bench] rb: ", bench->rb, fd);
+		put_bench("[bench] rr: ", bench->rr, fd);
+		put_bench("[bench] rra: ", bench->rra, fd);
+		put_bench("[bench] rrb: ", bench->rrb, fd);
+		put_bench("[bench] rrr: ", bench->rrr, fd);
 	}
-	put_bench("[bench] total ops: ", bench->total, fd);
-	put_bench("[bench] pa: ", bench->pa, fd);
-	put_bench("[bench] pb: ", bench->pb, fd);
-	put_bench("[bench] sa: ", bench->sa, fd);
-	put_bench("[bench] sb: ", bench->sb, fd);
-	put_bench("[bench] ss: ", bench->ss, fd);
-	put_bench("[bench] ra: ", bench->ra, fd);
-	put_bench("[bench] rb: ", bench->rb, fd);
-	put_bench("[bench] rr: ", bench->rr, fd);
-	put_bench("[bench] rra: ", bench->rra, fd);
-	put_bench("[bench] rrb: ", bench->rrb, fd);
-	put_bench("[bench] rrr: ", bench->rrr, fd);
 }
