@@ -26,10 +26,8 @@ The project is about **algorithmic complexity measured in a concrete way**: the 
 
 ### Team contributions
 
-<!-- Fill this in. The subject requires the README to clearly document what each learner did. -->
-
-* **joaooli2**: _TODO: list the files, modules or algorithms this learner wrote or reviewed._
-* **tfranca**: _TODO: list the files, modules or algorithms this learner wrote or reviewed._
+* **joaooli2**: code for the disorder metric, adaptative/complex sorts, README.md and final touchups/cleaning for norminette approval
+* **tfranca**: code for the operations, parsing and simple/medium sorts plus the header and makefile
 
 Both learners understand and can explain every algorithm described below.
 
@@ -182,6 +180,4 @@ Two doubly linked lists hold at most n nodes in total at any time (every element
 
 ### Use of AI
 
-<!-- Fill this in honestly. The subject requires stating for which tasks and which parts of the project AI was used. -->
-
-_TODO: describe which tasks AI helped with (for example: drafting this README, explaining complexity classes, suggesting test cases) and which parts of the code were written without it. Everything generated was reviewed, tested and is understood by both learners._
+AI helped mostly with understanding why specific simple algorithms weren't working, how it gets optimized and the README.md formatting. Claude and Gemini (Hydrogen) are being employed for these tasks.
